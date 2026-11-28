@@ -1,0 +1,55 @@
+DocIntel Proprietary License (All Rights Reserved)
+
+Copyright (c) 2026 Mohamed Elsayed Elsayed. All rights reserved.
+
+"Software" means all files in this repository and in any package distributed
+under the name "DocIntel" (including SKILL.md, scripts, references, templates,
+and documentation), whether obtained from GitHub, Agensi, or any other source.
+
+1. PERMITTED USE
+   You may download and use an unmodified copy of the Software, free of charge,
+   solely for your own personal or internal business purposes, for example by
+   loading it into an AI agent to analyze your own documents.
+
+2. RESTRICTIONS
+   Without prior written permission from the copyright holder, you may NOT:
+   a. copy, redistribute, republish, sublicense, sell, rent, or otherwise make
+      the Software available to any third party, in whole or in part;
+   b. modify, adapt, translate, or create derivative works of the Software;
+   c. incorporate the Software, in whole or in part, into any other skill,
+      product, service, repository, or dataset;
+   d. host or offer the Software, or functionality substantially derived from
+      it, as a service to others;
+   e. list, upload, or distribute the Software on any marketplace, website, or
+      repository other than the official listings published by the copyright
+      holder;
+   f. remove or alter any copyright, license, or attribution notice; or
+   g. use the Software, or its contents, to train or fine-tune machine
+      learning models.
+
+3. GITHUB
+   If the Software is hosted on GitHub, you may view it and fork it within
+   GitHub's platform as permitted by the GitHub Terms of Service. This
+   permission does not grant any rights beyond those in the GitHub Terms of
+   Service and does not override Section 2.
+
+4. OWNERSHIP
+   The Software is licensed, not sold. All rights not expressly granted are
+   reserved by the copyright holder. No rights are granted in any third-party
+   code, documents, or materials that may have inspired the Software.
+
+5. TERMINATION
+   This license terminates automatically if you breach any of its terms. Upon
+   termination you must stop using and delete all copies of the Software.
+
+6. NO WARRANTY
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR
+   PURPOSE, AND NON-INFRINGEMENT. THE SOFTWARE DOES NOT PROVIDE LEGAL ADVICE.
+
+7. LIMITATION OF LIABILITY
+   TO THE MAXIMUM EXTENT PERMITTED BY LAW, THE COPYRIGHT HOLDER SHALL NOT BE
+   LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM THE USE OF,
+   OR INABILITY TO USE, THE SOFTWARE.
+
+For permission requests or licensing inquiries, contact: mohamedhafez0311@gmail.com
